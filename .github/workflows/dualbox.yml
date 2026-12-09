@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-15-intel  # builds AU + VST3 + .pkg installer (universal: Intel x86_64 + Apple Silicon; Intel runner = shorter queues)
+          - os: macos-15    # universal binary (x86_64 + arm64, impostato in CMakeLists)
             name: macOS
     runs-on: ${{ matrix.os }}
     defaults:
